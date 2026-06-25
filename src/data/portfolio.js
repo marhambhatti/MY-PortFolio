@@ -84,7 +84,7 @@ export const projects = [
     title: "SlideWise AI",
     subtitle: "Slide & Document Explainer Platform",
     year: "2026",
-    github: "https://github.com/marhambhatti",
+    github: "https://github.com/marhambhatti/Slides-Explainer",
     description:
       "Flask web app that converts .pptx, .ppt, .pdf, and .docx files into slide-by-slide AI explanations using Groq's Llama 3.3 70B with multi-format parsing and persistent history tracking.",
     highlights: [

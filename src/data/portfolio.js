@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Muhammad Arham",
   title: "Full-Stack Developer & ML Engineer",
-  location: "Faisalabad, Punjab, Pakistan",
+  location: "Lahore, Punjab, Pakistan",
   email: "muhammadarham0372@gmail.com",
   linkedin: "https://linkedin.com/in/muhammad-arham-b342062a0",
   github: "https://github.com/marhambhatti",

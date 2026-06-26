@@ -1,7 +1,5 @@
 import { motion } from "framer-motion";
-import {
-  FaJava,
-} from "react-icons/fa";
+import { FaJava } from "react-icons/fa";
 import {
   SiJavascript,
   SiPython,
@@ -11,8 +9,12 @@ import {
   SiMongodb,
   SiExpress,
   SiFlask,
+  SiFastapi,
   SiTailwindcss,
   SiGithub,
+  SiPostman,
+  SiFigma,
+  SiJsonwebtokens,
   SiTensorflow,
   SiPytorch,
   SiScikitlearn,
@@ -32,8 +34,12 @@ const iconMap = {
   SiMongodb,
   SiExpress,
   SiFlask,
+  SiFastapi,
   SiTailwindcss,
   SiGithub,
+  SiPostman,
+  SiFigma,
+  SiJsonwebtokens,
   SiTensorflow,
   SiPytorch,
   SiScikitlearn,
@@ -54,7 +60,10 @@ function SkillBar({ name, level, icon, delay }) {
     >
       <div className="mb-2 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <Icon className="text-accent-light transition-transform group-hover:scale-110" size={18} />
+          <Icon
+            className="text-accent-light transition-transform group-hover:scale-110"
+            size={18}
+          />
           <span className="text-sm font-medium text-slate-200">{name}</span>
         </div>
         <span className="text-xs text-slate-500">{level}%</span>
